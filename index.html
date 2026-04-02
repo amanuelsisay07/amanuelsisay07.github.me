@@ -1,0 +1,280 @@
+export default function AmanuelSisayPortfolio() {
+  const skills = [
+    "QGIS",
+    "AutoCAD",
+    "SAP",
+    "ETABS",
+    "ArchiCAD",
+    "Microsoft Office",
+    "Data Analysis",
+    "Report Preparation",
+    "Teamwork",
+    "Communication",
+    "Time Management",
+  ];
+
+  const services = [
+    {
+      icon: "📍",
+      title: "GIS & Spatial Analysis",
+      description:
+        "Support for environmental and land-use analysis using QGIS, spatial datasets, and research-based mapping workflows.",
+    },
+    {
+      icon: "🏗️",
+      title: "Civil Engineering Support",
+      description:
+        "Engineering assistance for construction-related tasks, valuation work, technical documentation, and site-based reporting.",
+    },
+    {
+      icon: "🌿",
+      title: "Environmental Analysis",
+      description:
+        "Focused analysis of land-use change, hydrological data, and environmental impacts for academic and applied projects.",
+    },
+  ];
+
+  const experience = [
+    {
+      role: "Junior Engineer / Collateral Valuator",
+      company: "Commercial Bank of Ethiopia",
+      period: "June 2019 – September 2022",
+      details: [
+        "Valuated and assessed building projects for collateral purposes.",
+        "Prepared engineering reports and technical documentation.",
+        "Worked with technical and credit teams to improve accuracy and reporting quality.",
+      ],
+    },
+    {
+      role: "Trainee Site Engineer",
+      company: "RAMA Construction",
+      period: "December 2018 – June 2019",
+      details: [
+        "Assisted in construction site supervision and daily progress reporting.",
+        "Supported quality control and structural design-related tasks.",
+      ],
+    },
+  ];
+
+  const education = [
+    {
+      degree: "MSc in Civil and Environmental Engineering",
+      school: "University of Brescia, Italy",
+      meta: "Ongoing · Expected Graduation: February 2026",
+    },
+    {
+      degree: "BA in Management",
+      school: "Addis Amba College, Ethiopia",
+      meta: "2018 – 2021 · CGPA: 3.80 / 4.00",
+    },
+    {
+      degree: "BSc in Civil Engineering",
+      school: "University of Gondar, Ethiopia",
+      meta: "2013 – 2018 · CGPA: 3.61 / 4.00",
+    },
+  ];
+
+  return (
+    <div className="min-h-screen bg-[#161d2d] text-white font-sans">
+      <header className="sticky top-0 z-50 border-b border-white/10 bg-[#161d2d]/95 backdrop-blur">
+        <div className="mx-auto flex max-w-6xl items-center justify-between px-6 py-5">
+          <div>
+            <h1 className="text-3xl font-extrabold tracking-tight">Amanuel</h1>
+          </div>
+          <nav className="hidden gap-6 text-sm font-medium md:flex">
+            <a href="#home" className="transition hover:text-cyan-400">Home</a>
+            <a href="#about" className="transition hover:text-cyan-400">About</a>
+            <a href="#services" className="transition hover:text-cyan-400">Services</a>
+            <a href="#experience" className="transition hover:text-cyan-400">Experience</a>
+            <a href="#education" className="transition hover:text-cyan-400">Education</a>
+            <a href="#contact" className="transition hover:text-cyan-400">Contact</a>
+          </nav>
+        </div>
+      </header>
+
+      <main>
+        <section id="home" className="mx-auto grid max-w-6xl items-center gap-10 px-6 py-20 md:grid-cols-2 md:py-28">
+          <div>
+            <p className="mb-4 text-2xl font-bold md:text-4xl">Hello, It&apos;s Me</p>
+            <h2 className="mb-4 text-5xl font-extrabold leading-tight md:text-7xl">Amanuel Sisay</h2>
+            <h3 className="mb-6 text-3xl font-bold leading-snug md:text-5xl">
+              And I&apos;m a <span className="text-cyan-400">Civil & Environmental Engineer</span>
+            </h3>
+            <p className="max-w-2xl text-lg leading-8 text-white/85 md:text-xl">
+              I am a motivated engineering graduate student with professional experience in civil engineering,
+              valuation work, and environmental analysis. I work with <span className="font-semibold text-cyan-400">QGIS</span>, <span className="font-semibold text-cyan-400">AutoCAD</span>, <span className="font-semibold text-cyan-400">SAP</span>, and <span className="font-semibold text-cyan-400">ETABS</span> to support clear technical solutions.
+            </p>
+
+            <div className="mt-10 flex flex-wrap gap-4">
+              <a
+                href="#contact"
+                className="rounded-full bg-cyan-400 px-8 py-4 text-lg font-bold text-slate-900 shadow-[0_0_30px_rgba(34,211,238,0.55)] transition hover:-translate-y-0.5"
+              >
+                Contact Me
+              </a>
+              <a
+                href="#about"
+                className="rounded-full border border-cyan-400 px-8 py-4 text-lg font-bold text-cyan-400 transition hover:bg-cyan-400 hover:text-slate-900"
+              >
+                Read More
+              </a>
+            </div>
+          </div>
+
+          <div className="flex justify-center md:justify-end">
+            <div className="flex h-[320px] w-[320px] items-center justify-center rounded-[45%] border border-cyan-400/30 bg-[#313c51] shadow-2xl md:h-[440px] md:w-[420px]">
+              <div className="px-8 text-center">
+                <div className="mx-auto mb-5 flex h-24 w-24 items-center justify-center rounded-full bg-cyan-400/15 text-5xl">
+                  👨🏽‍💼
+                </div>
+                <p className="text-xl font-bold md:text-2xl">Professional Portfolio</p>
+                <p className="mt-3 text-sm leading-7 text-white/70 md:text-base">
+                  Clean, modern, and mobile-friendly presentation with a focus on professional information only.
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="about" className="bg-[#313c51]">
+          <div className="mx-auto grid max-w-6xl gap-10 px-6 py-20 md:grid-cols-2 md:items-center">
+            <div className="order-2 md:order-1">
+              <h2 className="mb-2 text-5xl font-extrabold md:text-7xl">
+                About <span className="text-cyan-400">Me</span>
+              </h2>
+              <h3 className="mb-8 text-3xl font-bold md:text-5xl">MSc Student & Engineering Professional</h3>
+              <p className="mb-6 text-lg leading-8 text-white/85 md:text-xl">
+                I am currently pursuing an MSc in Civil and Environmental Engineering at the University of Brescia.
+                My academic focus includes land-use change, evapotranspiration, and environmental analysis using spatial and hydrological data.
+              </p>
+              <p className="text-lg leading-8 text-white/85 md:text-xl">
+                Alongside my studies, I bring over three years of professional experience from the Commercial Bank of Ethiopia and site-based engineering exposure from RAMA Construction. I value clean technical work, teamwork, and practical problem-solving.
+              </p>
+            </div>
+
+            <div className="order-1 md:order-2">
+              <div className="rounded-[40px] bg-[#161d2d] p-8 shadow-2xl">
+                <h4 className="mb-6 text-2xl font-bold text-cyan-400">Core Skills</h4>
+                <div className="flex flex-wrap gap-3">
+                  {skills.map((skill) => (
+                    <span
+                      key={skill}
+                      className="rounded-full border border-cyan-400/30 bg-cyan-400/10 px-4 py-2 text-sm font-semibold text-cyan-300"
+                    >
+                      {skill}
+                    </span>
+                  ))}
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="services" className="mx-auto max-w-6xl px-6 py-20">
+          <h2 className="mb-14 text-center text-5xl font-extrabold md:text-7xl">
+            Our <span className="text-cyan-400">Services</span>
+          </h2>
+          <div className="grid gap-8 md:grid-cols-3">
+            {services.map((service) => (
+              <div key={service.title} className="rounded-[28px] bg-[#313c51] p-10 text-center shadow-xl transition hover:-translate-y-1">
+                <div className="mb-6 text-6xl">{service.icon}</div>
+                <h3 className="mb-5 text-3xl font-bold">{service.title}</h3>
+                <p className="mb-8 text-lg leading-8 text-white/80">{service.description}</p>
+                <button className="rounded-full bg-cyan-400 px-8 py-4 text-lg font-bold text-slate-900 shadow-[0_0_24px_rgba(34,211,238,0.45)]">
+                  Read More
+                </button>
+              </div>
+            ))}
+          </div>
+        </section>
+
+        <section id="experience" className="bg-[#313c51]">
+          <div className="mx-auto max-w-6xl px-6 py-20">
+            <h2 className="mb-14 text-center text-5xl font-extrabold md:text-7xl">
+              Work <span className="text-cyan-400">Experience</span>
+            </h2>
+            <div className="grid gap-8">
+              {experience.map((item) => (
+                <div key={item.role} className="rounded-[28px] bg-[#161d2d] p-8 shadow-xl md:p-10">
+                  <div className="mb-4 flex flex-col gap-2 md:flex-row md:items-center md:justify-between">
+                    <div>
+                      <h3 className="text-2xl font-bold md:text-3xl">{item.role}</h3>
+                      <p className="text-lg font-semibold text-cyan-400">{item.company}</p>
+                    </div>
+                    <span className="rounded-full bg-cyan-400/10 px-4 py-2 text-sm font-semibold text-cyan-300">
+                      {item.period}
+                    </span>
+                  </div>
+                  <ul className="space-y-3 text-lg leading-8 text-white/85">
+                    {item.details.map((detail) => (
+                      <li key={detail} className="flex gap-3">
+                        <span className="mt-2 text-cyan-400">•</span>
+                        <span>{detail}</span>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        <section id="education" className="mx-auto max-w-6xl px-6 py-20">
+          <h2 className="mb-14 text-center text-5xl font-extrabold md:text-7xl">
+            Education <span className="text-cyan-400">& Training</span>
+          </h2>
+          <div className="grid gap-8 md:grid-cols-3">
+            {education.map((item) => (
+              <div key={item.degree} className="rounded-[28px] bg-[#313c51] p-8 shadow-xl">
+                <h3 className="mb-4 text-2xl font-bold">{item.degree}</h3>
+                <p className="mb-3 text-lg font-semibold text-cyan-400">{item.school}</p>
+                <p className="text-base leading-7 text-white/80">{item.meta}</p>
+              </div>
+            ))}
+          </div>
+
+          <div className="mt-10 rounded-[28px] bg-[#313c51] p-8 shadow-xl md:p-10">
+            <h3 className="mb-5 text-2xl font-bold text-cyan-400">Certifications & Academic Focus</h3>
+            <div className="grid gap-4 text-lg leading-8 text-white/85 md:grid-cols-2">
+              <p>• AutoCAD, SAP, and ETABS training certificates</p>
+              <p>• Voluntarism certificate — Addishiwot Charity, University of Gondar</p>
+              <p>• MSc thesis focus: land-use change and evapotranspiration in the Adige River Basin</p>
+              <p>• Tools used in research: QGIS and hydrological data analysis</p>
+            </div>
+          </div>
+        </section>
+
+        <section id="contact" className="bg-[#161d2d]">
+          <div className="mx-auto max-w-4xl px-6 py-20 text-center">
+            <h2 className="mb-12 text-5xl font-extrabold md:text-7xl">
+              Contact <span className="text-cyan-400">Me!</span>
+            </h2>
+
+            <div className="grid gap-5 text-left">
+              <div className="rounded-[20px] bg-[#313c51] p-5 text-lg text-white/85">
+                <span className="block text-sm font-semibold uppercase tracking-wider text-cyan-400">Full Name</span>
+                Amanuel Sisay
+              </div>
+              <div className="rounded-[20px] bg-[#313c51] p-5 text-lg text-white/85">
+                <span className="block text-sm font-semibold uppercase tracking-wider text-cyan-400">Email Address</span>
+                amasis352@gmail.com
+              </div>
+              <div className="rounded-[20px] bg-[#313c51] p-5 text-lg text-white/85">
+                <span className="block text-sm font-semibold uppercase tracking-wider text-cyan-400">Mobile Number</span>
+                +39 351 674 1566
+              </div>
+              <div className="rounded-[20px] bg-[#313c51] p-5 text-lg text-white/85">
+                <span className="block text-sm font-semibold uppercase tracking-wider text-cyan-400">Location</span>
+                Brescia, Italy
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer className="bg-[#313c51] px-6 py-8 text-center text-lg text-white/90">
+        Copyright © 2026 by Amanuel Sisay | All Rights Reserved.
+      </footer>
+    </div>
+  );
+}
